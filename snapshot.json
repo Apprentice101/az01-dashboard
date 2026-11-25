@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-18",
-  "updatedAt": "2026-11-18T12:30:36.108Z",
-  "exportedAt": "2026-11-18T12:39:23.454Z",
+  "dataAsOf": "2026-11-25",
+  "updatedAt": "2026-11-25T13:44:54.508Z",
+  "exportedAt": "2026-11-25T13:48:08.885Z",
   "districtCode": "AZ-01",
   "data": {
     "DISTRICT": {
@@ -156,7 +156,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-01-12",
-        "lastVerified": "2026-11-18",
+        "lastVerified": "2026-11-25",
         "confidence": "high"
       },
       "src-az-irc-maps": {
@@ -180,7 +180,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-01-08",
-        "lastVerified": "2026-11-18",
+        "lastVerified": "2026-11-25",
         "confidence": "high"
       },
       "src-az-hb2022-law": {
@@ -192,7 +192,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-05-17",
-        "lastVerified": "2026-11-18",
+        "lastVerified": "2026-11-25",
         "confidence": "high"
       },
       "src-az-clean": {
@@ -228,7 +228,7 @@
         "sourceType": "civic-nonprofit",
         "hierarchyLevel": 5,
         "dateAccessed": "2026-01-10",
-        "lastVerified": "2026-11-18",
+        "lastVerified": "2026-11-25",
         "confidence": "high"
       },
       "src-eir-cure": {
@@ -2375,17 +2375,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-18-az01-auto",
-      "startedAt": "2026-11-18T12:30:28.459Z",
-      "completedAt": "2026-11-18T12:30:36.108Z",
+      "id": "run-2026-11-25-az01-auto",
+      "startedAt": "2026-11-25T13:44:46.680Z",
+      "completedAt": "2026-11-25T13:44:54.508Z",
       "triggerType": "scheduled",
       "sourcesChecked": 25,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-18 for AZ-01. Sources checked: 25. LLM verifications: 17. 4 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-11-25 for AZ-01. Sources checked: 25. LLM verifications: 17. 4 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-11-25T12:30:36.108Z",
+    "NEXT_REFRESH_AT": "2026-12-02T13:44:54.508Z",
     "WEEKLY_REPORT": {
       "id": "wr-az01-2026-w25",
       "periodStart": "2026-06-03",
