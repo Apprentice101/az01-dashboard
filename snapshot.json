@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-09",
-  "updatedAt": "2026-12-09T17:31:43.681Z",
-  "exportedAt": "2026-12-09T17:37:40.711Z",
+  "dataAsOf": "2026-12-16",
+  "updatedAt": "2026-12-16T14:59:18.438Z",
+  "exportedAt": "2026-12-16T15:02:38.451Z",
   "districtCode": "AZ-01",
   "data": {
     "DISTRICT": {
@@ -83,7 +83,7 @@
         "sourceType": "news",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-07-23",
-        "lastVerified": "2026-10-28",
+        "lastVerified": "2026-12-16",
         "confidence": "high",
         "notes": "July 15, 2026 settlement between the Maricopa County Board of Supervisors and Recorder Justin Heap resolving the authority dispute over election administration. Governs the November 3, 2026 general election and later contests. The July 21 primary ran under a separate interim plan adopted by the Arizona Supreme Court."
       },
@@ -156,7 +156,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-01-12",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "high"
       },
       "src-az-irc-maps": {
@@ -180,7 +180,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-01-08",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "high"
       },
       "src-az-hb2022-law": {
@@ -192,7 +192,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-05-17",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "high"
       },
       "src-az-clean": {
@@ -228,7 +228,7 @@
         "sourceType": "civic-nonprofit",
         "hierarchyLevel": 5,
         "dateAccessed": "2026-01-10",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "high"
       },
       "src-eir-cure": {
@@ -2375,17 +2375,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-09-az01-auto",
-      "startedAt": "2026-12-09T17:31:35.967Z",
-      "completedAt": "2026-12-09T17:31:43.681Z",
+      "id": "run-2026-12-16-az01-auto",
+      "startedAt": "2026-12-16T14:59:12.576Z",
+      "completedAt": "2026-12-16T14:59:18.438Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 25,
+      "sourcesChecked": 24,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-09 for AZ-01. Sources checked: 25. LLM verifications: 17. 4 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-16 for AZ-01. Sources checked: 24. LLM verifications: 14. 5 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-16T17:31:43.681Z",
+    "NEXT_REFRESH_AT": "2026-12-23T14:59:18.438Z",
     "WEEKLY_REPORT": {
       "id": "wr-az01-2026-w25",
       "periodStart": "2026-06-03",
